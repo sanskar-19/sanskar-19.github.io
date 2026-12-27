@@ -3,7 +3,7 @@ import { IDEAS as ALL, SURE, toy, calm, clamp, lerp, ease } from './core.js';
 import { YEARS } from './github.js';
 import { art, ink } from './quiet.js';
 const $ = s => document.querySelector(s), TAU = Math.PI * 2, root = document.documentElement, dark = () => root.dataset.theme === 'dark';
-const POST = 'https://medium.com/@sanskaaragrawal2001/from-founding-engineer-to-whatever-comes-next-000e0596f34a', GH = 'https://github.com/sanskar-19', LINKS = [['Email', 'mailto:sanskar.agrawal.cse@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/sanskarag/'], ['Medium', 'https://medium.com/@sanskaaragrawal2001'], ['Resume', 'resume.html'], ['GitHub', GH]];
+const POST = 'https://medium.com/@sanskaaragrawal2001/from-founding-engineer-to-whatever-comes-next-000e0596f34a', GH = 'https://github.com/sanskar-19', LINKS = [['Resume', 'resume.html'], ['LinkedIn', 'https://www.linkedin.com/in/sanskarag/'], ['GitHub', GH], ['Medium', 'https://medium.com/@sanskaaragrawal2001'], ['Email', 'mailto:sanskar.agrawal.cse@gmail.com']];
 // when, where, what as, the one line to remember (<em> is orange), the detail under it, a link. Oldest first; the last one is now.
 const MOM = 'https://www.linkedin.com/feed/update/urn:li:activity:7366073193964519425/';
 const TRIP = [
