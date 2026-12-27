@@ -18,7 +18,7 @@
 - 2018: Tagore Public School, Higher secondary, maths and computer science. I finished school with 95.8%. I studied maths and computer science in Allahabad, then went on to a computer science degree.
 - 2019: Institute of Engineering and Technology, BTech, computer science. One degree, and six internships on the side. I graduated in 2023 with 9.06 out of 10. By then I’d already worked at six companies.
 - 2021: BookSouls, Web engineer, intern. Where it all started. My first internship: two months of building web pages that work on any screen.
-- 2021: TrainerGoesOnline, Founding engineer, intern. An intern at a company that made $2M. I was a founding engineer there. I raised the page speed score by 74% for visitors around the world, and India Today featured the company.
+- 2021: TrainerGoesOnline, Founding engineer, intern. 100+ trainers. $1M+ in new sales. I was a founding engineer, still in college. We built sales pages for fitness trainers around the world. I raised the page speed score by 74%, and India Today featured the company.
 - 2021: QuillHash, Web engineer, intern. Launch, check and watch smart contracts in one place. I helped build Quillplay, the platform that does it.
 - 2021: Indian Influencer Network, Software engineer, intern. A new line of business , started as an intern. I introduced a marketplace for brands and influencers, and cut the code the site loads by 34%.
 - 2022: NestAway, Backend engineer, intern. Own a home the way you own stocks. I built a way for several people to share one property. I also cut the code the site loads to under 4% of its original size.
