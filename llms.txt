@@ -25,7 +25,7 @@
 - 2022: My3dMeta, Intern, then founding engineer. The first version helped raise ~$1.3M. I built it as an intern, then became a founding engineer. Version two brought in 11,000+ 3D designers and game developers.
 - 2024: BrowserStack, Full stack engineer. I did the research , not just the code. I worked on accessibility testing, and studied what a new group of customers needed from it.
 - 2024: Flint, Founding product engineer. ~$2M in revenue. Two engineers. I was employee #2. With the CTO, I built an AI teaching assistant for schools, took it from 80 workspaces to 53,000, and made it over 8x faster. We raised a $15M Series A, and product grew from 2 people to 10+.
-- 2026: Flint, Chief of staff, product. Find the blocker. See the loop. Ship the idea. I look for what slows us down and the pattern behind it, then fix it or try something new. That’s helped the team get 5x more done, got non-engineers shipping code, and saves $100Ks a year on AI.
+- 2026: Flint, Chief of staff, product. Find the blocker. See the loop. Ship the idea. I look for what slows us down and the pattern behind it, then fix it or try something new. That’s helped the team get 5x more done and got non-engineers shipping code.
 
 ## Links
 
